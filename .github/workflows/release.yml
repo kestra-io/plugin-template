@@ -33,8 +33,8 @@ jobs:
       - name: Release plugin using reusable action
         uses: kestra-io/actions/composite/plugin-release@main
         with:
-          gh-app-id: ${{ secrets.GH_BOT_APP_ID }}
-          gh-app-private-key: ${{ secrets.GH_BOT_PRIVATE_KEY }}
+          gh-app-id: ${{ secrets.RELEASE_APP_CLIENT_ID }}
+          gh-app-private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
           releaseVersion: ${{ github.event.inputs.releaseVersion }}
           kestraVersion: ${{ github.event.inputs.kestraVersion }}
           nextVersion: ${{ github.event.inputs.nextVersion }}
